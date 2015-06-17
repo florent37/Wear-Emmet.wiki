@@ -1,7 +1,7 @@
 To send datas, just create a Sender (can be used from Wear or Smartphone)
 
 ```java
-WearProtocol wearProtocol = emmet.createSender(WearProtocol.class);
+WearProtocol wearProtocol = Emmet.createSender(WearProtocol.class);
 ```
 
 And simply call method on the implemented protocol
