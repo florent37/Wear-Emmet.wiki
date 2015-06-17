@@ -1,6 +1,6 @@
 To receive datas, simply register a Receiver (can be used from Wear or Smartphone)
 ```java
-emmet.registerReceiver(WearProtocol.class,new WearProtocol() {
+Emmet.registerReceiver(WearProtocol.class,new WearProtocol() {
     @Override
     public void sayHello() {
         Log.d(TAG,"sayHello");
@@ -20,7 +20,7 @@ public class **** implements WearProtocol {
     @Override
     public void onCreate() {
         super.onCreate();
-        getEmmet().registerReceiver(WearProtocol.class,this);
+        Emmet.registerReceiver(WearProtocol.class,this);
     }
 
     @Override
