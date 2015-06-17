@@ -8,7 +8,7 @@ public class WearService extends EmmetWearableListenerService implements WearPro
     public void onCreate() {
         super.onCreate();
 
-        Emmet emmet = getEmmet();
+        //use Emmet.
     }
 
 }
@@ -24,27 +24,29 @@ public class WearServiceCustom extends WearableListenerService {
     @Override
     public void onCreate() {
         super.onCreate();
-        emmet.onCreate(this);
+        Emmet.onCreate(this);
+
+        //use Emmet.
     }
 
     @Override
     public void onDestroy() {
         super.onDestroy();
-        emmet.onDestroy();
+        Emmet.onDestroy();
     }
 
     @Override
     public void onMessageReceived(MessageEvent messageEvent) {
         super.onMessageReceived(messageEvent);
         //on WearableListenerService you have to dispatch onMessageReceived(x)
-        emmet.onMessageReceived(messageEvent);
+        Emmet.onMessageReceived(messageEvent);
     }
 
     @Override
     public void onDataChanged(DataEventBuffer dataEvents) {
         super.onDataChanged(dataEvents);
         //on WearableListenerService you have to dispatch onDataChanged(x)
-        emmet.onDataChanged(dataEvents);
+        Emmet.onDataChanged(dataEvents);
     }
 }
 ```
